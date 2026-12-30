@@ -5,6 +5,7 @@ HTML
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Roshni Zala | Video Editor</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
@@ -114,7 +115,12 @@ nav a:hover{
   justify-content:flex-end;
   align-items:flex-start;
   padding:110px 6% 50px;
-  background:radial-gradient(circle at 95% 15%,#ff1438 0,var(--wine) 18%,transparent 48%);
+  background:radial-gradient(
+    circle at 95% 15%,
+    #ff1438 0,
+    var(--wine) 18%,
+    transparent 48%
+  );
 }
 
 h1{
@@ -144,7 +150,13 @@ h1{
   display:block;
   height:12px;
   margin-top:6px;
-  background:repeating-linear-gradient(90deg,var(--red) 0 90px,transparent 90px 96px,var(--wine) 96px 210px,transparent 210px 216px);
+  background:repeating-linear-gradient(
+    90deg,
+    var(--red) 0 90px,
+    transparent 90px 96px,
+    var(--wine) 96px 210px,
+    transparent 210px 216px
+  );
 }
 
 .timeline i:nth-child(2){
@@ -170,7 +182,7 @@ section{
   padding:80px 6%;
   max-width:1200px;
   margin:auto;
-  scroll-margin-top:60px;
+  scroll-margin-top:70px;
 }
 
 .frame{
@@ -219,9 +231,14 @@ footer{
 <body>
 
 <header>
-  <a class="logo" href="#home">Roshni Zala</a>
 
-  <button id="menuBtn" aria-label="Menu" aria-expanded="false">
+  <a class="logo" href="#home">
+    Roshni Zala
+  </a>
+
+  <button id="menuBtn"
+          aria-label="Menu"
+          aria-expanded="false">
     <span></span>
     <span></span>
     <span></span>
@@ -230,13 +247,17 @@ footer{
   <nav id="menu">
     <a href="#home">Home</a>
     <a href="#commercial">Commercial</a>
+    <a href="#video2">Video Editing</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
+
 </header>
 
 <div class="hero" id="home">
+
   <h1>Portfolio</h1>
+
   <p>Roshni Zala | Video Editor</p>
 
   <a class="btn" href="#commercial">
@@ -248,18 +269,24 @@ footer{
     <i></i>
     <i></i>
   </div>
+
 </div>
 
+<!-- FIRST VIDEO -->
+
 <section id="commercial">
-  <h2>My Video Work</h2>
+
+  <h2>Commercial Video</h2>
 
   <div class="frame">
+
     <iframe
       src="https://drive.google.com/file/d/1MhiiqijvsvsYcyCZlbV3WSqMdfhxhUIi/preview"
-      title="Roshni Zala Video"
+      title="Commercial Video"
       allow="autoplay; fullscreen"
       allowfullscreen>
     </iframe>
+
   </div>
 
   <br>
@@ -270,25 +297,65 @@ footer{
      rel="noopener">
      Open Video
   </a>
+
 </section>
 
+<!-- SECOND VIDEO -->
+
+<section id="video2">
+
+  <h2>Video Editing</h2>
+
+  <div class="frame">
+
+    <iframe
+      src="https://drive.google.com/file/d/1NswDjvFtD_CaKafblYi6dRdiZa9UExHN/preview"
+      title="Video Editing Project"
+      allow="autoplay; fullscreen"
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+  <br>
+
+  <a class="btn"
+     href="https://drive.google.com/file/d/1NswDjvFtD_CaKafblYi6dRdiZa9UExHN/view"
+     target="_blank"
+     rel="noopener">
+     Open Video
+  </a>
+
+</section>
+
+<!-- ABOUT ME -->
+
 <section id="about">
+
   <h2>About Me</h2>
 
   <p class="about">
+
     Hi, I am Roshni Zala, a passionate video editor.
+
     I create engaging and creative videos that help
     brands and content creators connect with their audience.
 
     I love transforming simple footage into attractive,
     professional and impactful visual stories.
+
   </p>
+
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
+
   <h2>Contact Me</h2>
 
   <div class="links">
+
     <a class="btn"
        href="mailto:roshniahir14@gmail.com">
        Email Me
@@ -305,7 +372,9 @@ footer{
        href="tel:+916354553590">
        Call Me
     </a>
+
   </div>
+
 </section>
 
 <footer>
@@ -313,6 +382,7 @@ footer{
 </footer>
 
 <script>
+
 const btn = document.getElementById("menuBtn");
 const menu = document.getElementById("menu");
 
@@ -328,6 +398,7 @@ btn.onclick = function(){
 menu.onclick = function(){
   setMenu(false);
 };
+
 </script>
 
 </body>
