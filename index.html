@@ -1,449 +1,219 @@
 HTML
 
-<!-- HOME PAGE - MOTION GRAPHICS -->
-<div class="hero motion-hero" id="home">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Info Insight | Video Editor & Thumbnail Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
 
-  <div class="motion-bg">
-    <div class="glow glow-one"></div>
-    <div class="glow glow-two"></div>
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
+<style>
+:root{--bg:#070305;--panel:#170b10;--red:#e3102f;--wine:#5a0716;--text:#fff;--muted:#c4b4b9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 Manrope,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:24px}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:rgba(7,3,5,.92)}
+.logo{font:400 1.5rem Anton,Impact,sans-serif}
+.logo img{height:40px;display:block}
+#menuBtn{background:none;border:0;width:44px;height:44px;cursor:pointer}
+#menuBtn span{display:block;height:3px;width:28px;margin:6px auto;background:#fff}
+nav{position:absolute;top:100%;right:6%;background:var(--panel);min-width:230px;display:none;border-top:3px solid var(--red)}
+nav.open{display:block}
+nav a{display:block;padding:13px 22px}
+nav a:hover,nav a:focus{background:var(--wine)}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:110px 6% 50px;background:radial-gradient(circle at 95% 15%,#ff1438 0,var(--wine) 18%,transparent 48%)}
+h1{font-size:clamp(4rem,18vw,13rem)}
+.hero p{font-size:1.2rem;margin-bottom:22px}
+.btn{display:inline-block;background:var(--red);padding:12px 24px;font-weight:700}
+.timeline{width:100%;margin-top:44px;position:relative}
+.timeline i{display:block;height:12px;margin-top:6px;background:repeating-linear-gradient(90deg,var(--red) 0 90px,transparent 90px 96px,var(--wine) 96px 210px,transparent 210px 216px)}
+.timeline i:nth-child(2){background-position:70px}
+.timeline i:nth-child(3){background-position:150px;opacity:.6}
+.timeline:after{content:"";position:absolute;left:38%;top:-10px;bottom:-10px;width:2px;background:#fff}
+section{padding:80px 6%;max-width:1200px;margin:auto;scroll-margin-top:60px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{display:block}
+.frame{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--wine),var(--panel));overflow:hidden;display:grid;place-items:center;color:var(--muted)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.card:hover img,.card:focus img{transform:scale(1.05)}
+.frame:after{content:"▶";position:absolute;right:12px;bottom:12px;background:var(--red);color:#fff;border-radius:10px;padding:4px 18px;pointer-events:none}
+.card p{padding-top:8px;font-weight:700}
+.about{max-width:60ch;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+footer{text-align:center;padding:30px;color:var(--muted)}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero{min-height:85vh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame img{transition:none}}
+</style>
+</head>
+
+<body>
+<header>
+  <a class="logo" href="#home">Info Insight</a>
+
+  <button id="menuBtn" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="menu">
+    <a href="#home">Home</a>
+    <a href="#commercial">Commercial</a>
+    <a href="#thumbnails">Thumbnail Designing</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact 63545 53590</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Portfolio</h1>
+  <p>Info Insight, video editor and thumbnail designer</p>
+  <a class="btn" href="#commercial">View my work</a>
+  <div class="timeline" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </div>
+</div>
+
+<section id="commercial">
+  <h2>Commercial</h2>
+
+  <div class="frame">
+    <iframe
+      src="https://drive.google.com/file/d/1NswDjvFtD_CaKafblYi6dRdiZa9UExHN/preview"
+      width="100%"
+      height="100%"
+      style="position:absolute;inset:0;border:0"
+      allow="autoplay"
+      allowfullscreen>
+    </iframe>
   </div>
 
-  <div class="hero-content">
+  <p>My Video Editing Project</p>
+</section>
 
-    <div class="top-label">
-      <span class="live-dot"></span>
-      CREATIVE VIDEO EDITOR
-    </div>
+<section id="thumbnails">
+  <h2>Thumbnail Designing</h2>
 
-    <p class="hello-text">HELLO, I'M</p>
+  <div class="grid">
 
-    <h1 class="main-name">
-      ROSHNI
-      <span>ZALA.</span>
-    </h1>
+    <a class="card" data-video="one">
+      <div class="frame">Thumbnail 1</div>
+      <p>Project one</p>
+    </a>
 
-    <div class="animated-line"></div>
+    <a class="card" data-video="two">
+      <div class="frame">Thumbnail 2</div>
+      <p>Project two</p>
+    </a>
 
-    <h2 class="editor-title">
-      VIDEO EDITOR
-      <span class="outline-text">& MOTION GRAPHICS</span>
-    </h2>
+    <a class="card" data-video="three">
+      <div class="frame">Thumbnail 3</div>
+      <p>Project three</p>
+    </a>
 
-    <p class="hero-description">
-      Creating Visual Stories Through
-      <strong>Creative Editing & Motion.</strong>
-    </p>
-
-    <div class="skill-tags">
-      <span>REELS EDITING</span>
-      <span>COMMERCIAL</span>
-      <span>MOTION GRAPHICS</span>
-    </div>
-
-    <a class="btn hero-btn" href="#commercial">
-      VIEW MY WORK <span>↗</span>
+    <a class="card" data-video="four">
+      <div class="frame">Thumbnail 4</div>
+      <p>Project four</p>
     </a>
 
   </div>
+</section>
 
-  <div class="visual-panel">
+<section id="about">
+  <h2>About</h2>
+  <p class="about">
+    I’m the editor behind Info Insight. I edit videos and design thumbnails.
+    I focus on creative video editing, engaging content and professional
+    thumbnail designing.
+  </p>
+</section>
 
-    <div class="visual-circle">
-      <div class="circle-inner">
-        <span class="play-icon">▶</span>
-        <span class="circle-text">CREATIVE • EDIT • DESIGN</span>
-      </div>
-    </div>
+<section id="contact">
+  <h2>Contact</h2>
 
-    <div class="floating-card card-one">
-      <span>01</span>
-      VIDEO EDITING
-    </div>
+  <div class="links">
+    <a class="btn" href="mailto:roshniahir14@gmail.com">Email me</a>
 
-    <div class="floating-card card-two">
-      <span>02</span>
-      MOTION DESIGN
-    </div>
+    <a class="btn" href="https://wa.me/916354553590" target="_blank" rel="noopener">
+      WhatsApp
+    </a>
 
-    <div class="floating-card card-three">
-      <span>03</span>
-      VISUAL STORY
-    </div>
-
+    <a class="btn" href="https://youtube.com/" target="_blank" rel="noopener">
+      YouTube
+    </a>
   </div>
+</section>
 
-  <div class="bottom-caption">
-    <span>PORTFOLIO 2027</span>
-    <span>CREATIVITY IN EVERY FRAME</span>
-  </div>
+<footer>© Info Insight</footer>
 
-</div>
+<script>
+const videos = {
+  one: {
+    link: "https://drive.google.com/file/d/1NswDjvFtD_CaKafblYi6dRdiZa9UExHN/view?usp=drivesdk",
+    image: ""
+  },
 
-<style>
+  two: {
+    link: "https://drive.google.com/file/d/1MhiiqijvsvsYcyCZlbV3WSqMdfhxhUIi/view?usp=drivesdk",
+    image: ""
+  },
 
-/* HOME MOTION GRAPHICS */
+  three: {
+    link: "",
+    image: ""
+  },
 
-.motion-hero {
-  min-height: 100vh;
-  position: relative;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-direction: row;
-  overflow: hidden;
-  padding: 120px 7% 90px;
-  background: #080308;
-  isolation: isolate;
-}
-
-.motion-bg {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-}
-
-.glow {
-  position: absolute;
-  width: 450px;
-  height: 450px;
-  border-radius: 50%;
-  filter: blur(100px);
-  opacity: .35;
-}
-
-.glow-one {
-  background: #e3102f;
-  top: 5%;
-  right: 5%;
-  animation: floatGlow 7s infinite alternate;
-}
-
-.glow-two {
-  background: #7800ff;
-  bottom: -20%;
-  left: 10%;
-  animation: floatGlow 9s infinite alternate-reverse;
-}
-
-@keyframes floatGlow {
-  from { transform: translate(0,0) scale(.8); }
-  to { transform: translate(-70px,50px) scale(1.3); }
-}
-
-.orbit {
-  position: absolute;
-  border: 1px solid rgba(255,255,255,.12);
-  border-radius: 50%;
-  width: 550px;
-  height: 550px;
-  right: 5%;
-  top: 10%;
-  animation: rotateOrbit 20s linear infinite;
-}
-
-.orbit-two {
-  width: 700px;
-  height: 700px;
-  right: 0;
-  top: 0;
-  border-style: dashed;
-  animation-direction: reverse;
-  animation-duration: 35s;
-}
-
-@keyframes rotateOrbit {
-  to { transform: rotate(360deg); }
-}
-
-.hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: 650px;
-}
-
-.top-label {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  border: 1px solid #5d2634;
-  border-radius: 30px;
-  padding: 9px 17px;
-  color: #ff8294;
-  font-size: 11px;
-  letter-spacing: 3px;
-  margin-bottom: 35px;
-}
-
-.live-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #ff244d;
-  box-shadow: 0 0 15px #ff244d;
-  animation: blink 1s infinite;
-}
-
-@keyframes blink {
-  50% { opacity: .2; }
-}
-
-.hello-text {
-  color: #aaa;
-  letter-spacing: 8px;
-  font-size: 15px;
-  animation: reveal 1s both;
-}
-
-.main-name {
-  font-family: Anton, Impact, sans-serif;
-  font-size: clamp(65px, 11vw, 125px);
-  line-height: .95;
-  margin: 12px 0;
-  letter-spacing: 2px;
-  animation: reveal 1.2s both;
-}
-
-.main-name span {
-  display: block;
-  color: #f02b50;
-  text-shadow: 0 0 35px #e3102f66;
-}
-
-.animated-line {
-  width: 100px;
-  height: 4px;
-  background: #ed1741;
-  margin: 25px 0;
-  animation: lineMove 2s ease-in-out infinite alternate;
-}
-
-@keyframes lineMove {
-  from { width: 50px; }
-  to { width: 180px; }
-}
-
-.editor-title {
-  font-family: Anton, Impact, sans-serif;
-  font-size: clamp(27px, 4vw, 42px);
-  letter-spacing: 2px;
-  margin-bottom: 15px;
-}
-
-.outline-text {
-  display: block;
-  color: transparent;
-  -webkit-text-stroke: 1px #ff4867;
-  font-size: .8em;
-  margin-top: 7px;
-}
-
-.hero-description {
-  color: #c5b8bd;
-  font-size: 15px;
-  margin: 20px 0;
-}
-
-.hero-description strong {
-  color: white;
-}
-
-.skill-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 25px 0;
-}
-
-.skill-tags span {
-  padding: 8px 13px;
-  border: 1px solid #642031;
-  color: #ff9bad;
-  font-size: 10px;
-  letter-spacing: 1px;
-  border-radius: 4px;
-}
-
-.hero-btn {
-  margin-top: 12px;
-  padding: 15px 27px;
-  letter-spacing: 1px;
-  box-shadow: 0 0 25px #e3102f55;
-}
-
-.hero-btn span {
-  margin-left: 15px;
-  font-size: 18px;
-}
-
-/* RIGHT MOTION GRAPHIC */
-
-.visual-panel {
-  position: relative;
-  width: 390px;
-  height: 390px;
-  flex-shrink: 0;
-  margin-right: 3%;
-}
-
-.visual-circle {
-  position: absolute;
-  inset: 25px;
-  border: 2px solid #e3102f;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 45px #e3102f55,
-              inset 0 0 45px #e3102f22;
-  animation: circlePulse 3s infinite alternate;
-}
-
-@keyframes circlePulse {
-  from { transform: scale(.94); }
-  to { transform: scale(1.05); }
-}
-
-.circle-inner {
-  width: 70%;
-  height: 70%;
-  border: 1px dashed #ff637e;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 20px;
-  animation: rotateOrbit 15s linear infinite;
-}
-
-.play-icon {
-  font-size: 55px;
-  color: #ff3157;
-  text-shadow: 0 0 30px #ff3157;
-}
-
-.circle-text {
-  font-size: 10px;
-  letter-spacing: 3px;
-  color: white;
-}
-
-.floating-card {
-  position: absolute;
-  background: #190a12;
-  border: 1px solid #8b263f;
-  padding: 13px 18px;
-  font-size: 11px;
-  letter-spacing: 1px;
-  color: white;
-  box-shadow: 0 10px 30px #000;
-  animation: cardFloat 4s ease-in-out infinite alternate;
-}
-
-.floating-card span {
-  color: #ff3157;
-  margin-right: 8px;
-}
-
-.card-one {
-  top: 5%;
-  right: -5%;
-}
-
-.card-two {
-  bottom: 22%;
-  left: -15%;
-  animation-delay: 1s;
-}
-
-.card-three {
-  bottom: 0;
-  right: 0;
-  animation-delay: 2s;
-}
-
-@keyframes cardFloat {
-  to { transform: translateY(-15px); }
-}
-
-.bottom-caption {
-  position: absolute;
-  bottom: 25px;
-  left: 7%;
-  right: 7%;
-  display: flex;
-  justify-content: space-between;
-  color: #8c7880;
-  font-size: 10px;
-  letter-spacing: 3px;
-}
-
-@keyframes reveal {
-  from {
-    opacity: 0;
-    transform: translateY(35px);
+  four: {
+    link: "",
+    image: ""
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
+};
 
-/* MOBILE RESPONSIVE */
+document.querySelectorAll("[data-video]").forEach(card => {
 
-@media(max-width: 800px) {
+  const video = videos[card.dataset.video];
 
-  .motion-hero {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 115px 7% 90px;
+  if (!video) return;
+
+  const {link, image} = video;
+
+  if (link) {
+    card.href = link;
+    card.target = "_blank";
+    card.rel = "noopener";
   }
 
-  .hero-content {
-    width: 100%;
+  const id = (link.match(/\/d\/([\w-]+)/) || [])[1];
+
+  const src = image || (
+    id ? `https://drive.google.com/thumbnail?id=${id}&sz=w1000` : ""
+  );
+
+  if (src) {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = card.querySelector("p").textContent;
+    card.querySelector(".frame").append(img);
   }
 
-  .main-name {
-    font-size: clamp(65px, 18vw, 100px);
-  }
+});
 
-  .visual-panel {
-    width: 260px;
-    height: 260px;
-    align-self: center;
-    margin: 65px auto 30px;
-  }
+const btn = document.getElementById("menuBtn");
+const menu = document.getElementById("menu");
 
-  .visual-circle {
-    inset: 15px;
-  }
+const setMenu = open => {
+  menu.classList.toggle("open", open);
+  btn.setAttribute("aria-expanded", open);
+};
 
-  .orbit {
-    width: 350px;
-    height: 350px;
-    right: -20%;
-  }
+btn.onclick = () => {
+  setMenu(!menu.classList.contains("open"));
+};
 
-  .orbit-two {
-    width: 450px;
-    height: 450px;
-  }
+menu.onclick = () => setMenu(false);
+</script>
 
-  .bottom-caption {
-    font-size: 8px;
-    letter-spacing: 1px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .motion-hero *,
-  .motion-hero *::before,
-  .motion-hero *::after {
-    animation: none !important;
-  }
-}
-
-</style>
+</body>
+</html>
